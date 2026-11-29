@@ -1,5 +1,5 @@
 name= "Evangelia Cheimonidi"
-text= f"Το ονοματεπώνυμο μου είναι {name} "
+text= f"My full name is {name} "
 print(text)
 
 university= "Athens University of Economics and Business"
