@@ -15,3 +15,9 @@ def test_is_valid_bags_normal():
 def test_is_valid_bags_high():
     assert is_valid_bags(5) == False
 
+def test_is_valid_bags_():
+    assert is_valid_bags(-1) == False
+
+def test_is_valid_bags():
+    assert is_valid_bags(3) == False
+
