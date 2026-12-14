@@ -17,7 +17,7 @@ def test_flights_with_no_relevant_destination():
 def test_empty_list():
     assert flights_to([], "NRT") == []
     
-def test_flights_with_no_booked_seats():
+def test_flights_with_destination_zero_reservations():
     flights = [{"flight": "A1 251", "to": "LCA", "seats": 200, "booked": 200},
                     {"flight": "A5 779", "to": "NRT", "seats": 180, "booked": 171},
                     {"flight": "A2 385", "to": "JFK", "seats": 350, "booked": 210},
