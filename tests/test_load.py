@@ -1,4 +1,4 @@
-#from app.storage import load_records
+from app.storage import load_records
 
 def test_load_converts_numbers(tmp_path):
     data = tmp_path / "records.csv"
