@@ -10,4 +10,14 @@ def save_records(records,path):
     Empty records ({}) are skipped.
     Returns the number of records written.
     """
-    ...
+    fieldnames=["flight", "to", "seats", "booked"]
+    count = 0
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f,fieldnames)
+        writer.writeheader()
+        for record in records:
+            if not record:                
+                continue
+            writer.writerow(record)
+            count=count+1
+    return count 
